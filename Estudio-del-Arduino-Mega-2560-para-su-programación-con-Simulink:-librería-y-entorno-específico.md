@@ -48,7 +48,7 @@
 
 10 ¿Cómo se implementa el control de trayectorias? 
 
-Una vez que tienes el control básico del motor, puedes desarrollar algoritmos más avanzados para la planificación de trayectorias. A continuación, se describe un proceso simple de planificación de trayectorias para un robot móvil:
+    Una vez que tienes el control básico del motor, puedes desarrollar algoritmos más avanzados para la planificación de trayectorias. A continuación, se describe un proceso simple de planificación de trayectorias para un robot móvil:
 
     Bloque de Generación de Trayectorias: o Puedes usar un bloque de Signal Builder o un Signal Generator en Simulink para generar trayectorias predefinidas, como una curva circular o una trayectoria en línea recta. o Configura el bloque para que genere la velocidad y la dirección del robot según los puntos de referencia de la trayectoria.
     Control de Velocidad Diferencial: o Si estás usando un robot de dos ruedas con control diferencial (donde las ruedas derecha e izquierda se controlan por separado), necesitarás calcular las velocidades de cada motor. o Puedes usar una fórmula simple basada en el radio de giro:
