@@ -2,39 +2,39 @@
 
 1 ¿Cómo se instala la librería? 
 
-Siguiendo los siguientes pasos: MatlabAdd-Ons Buscar: “Arduino simulink”  seleccionamos: “Simulink-Support Package for Arduino Hardware”  Instalar.
+    Siguiendo los siguientes pasos: MatlabAdd-Ons Buscar: “Arduino simulink”  seleccionamos: “Simulink-Support Package for Arduino Hardware”  Instalar.
 
 2 ¿Qué nos permite hacer esta librería?
 
-Permite crear y ejecutar modelos de Simulink en placas Arduino. Este paquete de soporte incluye una biblioteca de bloques Simulink para configurar y acceder a sensores, actuadores e interfaces de comunicación de Arduino. También permite monitorizar de forma iteractiva algoritmos desarrollados en Simulink que se ejecuten en Arduino.
+    Permite crear y ejecutar modelos de Simulink en placas Arduino. Este paquete de soporte incluye una biblioteca de bloques Simulink para configurar y acceder a sensores, actuadores e interfaces de comunicación de Arduino. También permite monitorizar de forma iteractiva algoritmos desarrollados en Simulink que se ejecuten en Arduino.
 
 3 ¿Para poder trabajarlo tiene que estar la placa de Arduino siempre conectada?
 
 4 ¿Qué ventajas representa este modelo gráfico frente al modelo textual? 
 
-Modelado visual: Simulink ofrece un enfoque gráfico para el desarrollo de sistemas embebidos, lo que permite diseñar sistemas complejos sin la necesidad de escribir código manualmente en C o C++. Esto puede ser útil en proyectos de investigación, prototipado rápido o educación, donde los usuarios pueden estar más cómodos trabajando con bloques gráficos en lugar de programar. 
-Menos errores sintácticos: El uso de bloques gráficos reduce la probabilidad de errores comunes en la programación textual, como la sintaxis incorrecta, haciendo que el desarrollo de proyectos sea más intuitivo y ágil. Rapidez en la iteración y pruebas: Los cambios se pueden realizar visualmente y verificar rápidamente, lo que puede acelerar el proceso de desarrollo y depuración.
+    Modelado visual: Simulink ofrece un enfoque gráfico para el desarrollo de sistemas embebidos, lo que permite diseñar sistemas complejos sin la necesidad de escribir código manualmente en C o C++. Esto puede ser útil en proyectos de investigación, prototipado rápido o educación, donde los usuarios pueden estar más cómodos trabajando con bloques gráficos en lugar de programar. 
+    Menos errores sintácticos: El uso de bloques gráficos reduce la probabilidad de errores comunes en la programación textual, como la sintaxis incorrecta, haciendo que el desarrollo de proyectos sea más intuitivo y ágil. Rapidez en la iteración y pruebas: Los cambios se pueden realizar visualmente y verificar rápidamente, lo que puede acelerar el proceso de desarrollo y depuración.
 
 5 ¿Se puede trabajar en tiempo real con el hardware? 
 
-Si, a través de los siguientes métodos: 
--External Mode: Simulink permite monitorear el comportamiento de la placa en tiempo real a través de la External Mode. Esta característica es crucial para ajustar parámetros, monitorear señales y verificar el comportamiento del sistema sin tener que detener y volver a cargar el código cada vez que se realiza un ajuste. 
--Feedback inmediato: Al poder interactuar en tiempo real con los sensores y actuadores conectados al Arduino, puedes ajustar tu modelo en función de los datos recibidos de inmediato, lo que es muy útil para pruebas en sistemas de control o robots.
+    Si, a través de los siguientes métodos: 
+    -External Mode: Simulink permite monitorear el comportamiento de la placa en tiempo real a través de la External Mode. Esta característica es crucial para ajustar parámetros, monitorear señales y verificar el comportamiento del sistema sin tener que detener y volver a cargar el código cada vez que se realiza un ajuste. 
+    -Feedback inmediato: Al poder interactuar en tiempo real con los sensores y actuadores conectados al Arduino, puedes ajustar tu modelo en función de los datos recibidos de inmediato, lo que es muy útil para pruebas en sistemas de control o robots.
 
 6 ¿Qué ventajas presenta la automatización del flujo de trabajo? 
 
-Generación automática de código: Simulink convierte automáticamente el modelo gráfico en código C, lo que permite a los ingenieros centrarse en el diseño del sistema sin preocuparse por la generación manual de código eficiente. 
-Optimización del código: A través de herramientas como Embedded Coder (que puede ser integrado con Simulink), se puede generar código optimizado para sistemas embebidos con limitaciones de recursos, como el Arduino Mega 2560. Esto es especialmente importante cuando se buscan soluciones eficientes para aplicaciones de tiempo real.
+    Generación automática de código: Simulink convierte automáticamente el modelo gráfico en código C, lo que permite a los ingenieros centrarse en el diseño del sistema sin preocuparse por la generación manual de código eficiente. 
+    Optimización del código: A través de herramientas como Embedded Coder (que puede ser integrado con Simulink), se puede generar código optimizado para sistemas embebidos con limitaciones de recursos, como el Arduino Mega 2560. Esto es especialmente importante cuando se buscan soluciones eficientes para aplicaciones de tiempo real.
 
 7 ¿Cómo se realiza la implementación en tiempo real y como interviene la capacidad del procesamiento?
 
-Limitaciones de procesamiento del Arduino Mega 2560: Aunque el Mega 2560 tiene más pines y memoria que otras placas Arduino, sigue siendo una plataforma con un microcontrolador de 8 bits a 16 MHz, lo que significa que el procesamiento en tiempo real y las tareas computacionalmente intensivas pueden ser un desafío. Al modelar en Simulink, hay que tener en cuenta estas limitaciones para evitar modelos que no puedan ejecutarse eficientemente en la placa. 
-Optimización del modelo: Al diseñar modelos en Simulink, es importante optimizarlos para el hardware específico. Por ejemplo, minimizar el uso de funciones complejas, ajustar los pasos de simulación y asegurarse de que los bucles de control tengan tiempos de ejecución compatibles con la capacidad del procesador.
+    Limitaciones de procesamiento del Arduino Mega 2560: Aunque el Mega 2560 tiene más pines y memoria que otras placas Arduino, sigue siendo una plataforma con un microcontrolador de 8 bits a 16 MHz, lo que significa que el procesamiento en tiempo real y las tareas computacionalmente intensivas pueden ser un desafío. Al modelar en Simulink, hay que tener en cuenta estas limitaciones para evitar modelos que no puedan ejecutarse eficientemente en la placa. 
+    Optimización del modelo: Al diseñar modelos en Simulink, es importante optimizarlos para el hardware específico. Por ejemplo, minimizar el uso de funciones complejas, ajustar los pasos de simulación y asegurarse de que los bucles de control tengan tiempos de ejecución compatibles con la capacidad del procesador.
 
 8 ¿Se puede integrar con otras herramientas de Matlab?
 
-Simulink y MATLAB: Simulink puede integrarse fácilmente con scripts de MATLAB, lo que permite crear modelos que combinen simulaciones gráficas con cálculos matemáticos más avanzados, lo que abre la puerta a aplicaciones más complejas, como el procesamiento de señales, análisis estadístico y diseño de algoritmos avanzados. 
-Interacción con Machine Learning e IA: Dado que MATLAB tiene herramientas robustas para Machine Learning y Inteligencia Artificial, puedes entrenar modelos en MATLAB y luego implementarlos en un Arduino Mega 2560 a través de Simulink. Aunque las capacidades de procesamiento de Arduino son limitadas, ciertos algoritmos simplificados de IA, como los clasificadores o las redes neuronales simples, pueden implementarse para tareas específicas.
+    Simulink y MATLAB: Simulink puede integrarse fácilmente con scripts de MATLAB, lo que permite crear modelos que combinen simulaciones gráficas con cálculos matemáticos más avanzados, lo que abre la puerta a aplicaciones más complejas, como el procesamiento de señales, análisis estadístico y diseño de algoritmos avanzados. 
+    Interacción con Machine Learning e IA: Dado que MATLAB tiene herramientas robustas para Machine Learning y Inteligencia Artificial, puedes entrenar modelos en MATLAB y luego implementarlos en un Arduino Mega 2560 a través de Simulink. Aunque las capacidades de procesamiento de Arduino son limitadas, ciertos algoritmos simplificados de IA, como los clasificadores o las redes neuronales simples, pueden implementarse para tareas específicas.
 
 9 ¿Qué pasos hay que seguir para controlar motores en simulikn?
 
