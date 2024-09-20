@@ -2,7 +2,7 @@
 
 1 ¿Cómo se instala la librería? 
 
-    Siguiendo los siguientes pasos: MatlabAdd-Ons Buscar: “Arduino simulink”  seleccionamos: “Simulink-Support Package for Arduino Hardware”  Instalar.
+    Siguiendo los siguientes pasos: Matlab-->Add-Ons--> Buscar: “Arduino simulink” --> seleccionamos: “Simulink-Support Package for Arduino Hardware” --> Instalar.
 
 2 ¿Qué nos permite hacer esta librería?
 
