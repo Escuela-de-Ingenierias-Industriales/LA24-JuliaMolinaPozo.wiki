@@ -38,13 +38,13 @@ Interacción con Machine Learning e IA: Dado que MATLAB tiene herramientas robus
 
 9 ¿Qué pasos hay que seguir para controlar motores en simulikn?
 
-  1 Abrir Simulink: • En MATLAB, escribe simulink para abrir la interfaz de Simulink. • Crea un nuevo modelo. 
+    1 Abrir Simulink: • En MATLAB, escribe simulink para abrir la interfaz de Simulink. • Crea un nuevo modelo. 
   
-  2 Añadir los bloques de Arduino: • Abre la Biblioteca de Simulink. • Busca en la librería el soporte para Arduino y selecciona Simulink Support Package for Arduino Hardware. • Arrastra y suelta los siguientes bloques: o Digital Output: Para controlar las direcciones de los motores. o PWM Output: Para ajustar la velocidad de los motores. 
+    2 Añadir los bloques de Arduino: • Abre la Biblioteca de Simulink. • Busca en la librería el soporte para Arduino y selecciona Simulink Support Package for Arduino Hardware. • Arrastra y suelta los siguientes bloques: o Digital Output: Para controlar las direcciones de los motores. o PWM Output: Para ajustar la velocidad de los motores. 
 
-  3 Configurar el control de motores: • Conecta el controlador de motor (L298N o L293D) al Arduino. El controlador de motores necesita señales PWM para ajustar la velocidad y pines digitales para controlar la dirección. • Configura el bloque PWM Output seleccionando el pin adecuado (por ejemplo, el pin 9 o 10) que está conectado al controlador del motor. • Configura el bloque Digital Output para manejar las señales de dirección (por ejemplo, el pin 12 o 13 del Arduino). 
+    3 Configurar el control de motores: • Conecta el controlador de motor (L298N o L293D) al Arduino. El controlador de motores necesita señales PWM para ajustar la velocidad y pines digitales para controlar la dirección. • Configura el bloque PWM Output seleccionando el pin adecuado (por ejemplo, el pin 9 o 10) que está conectado al controlador del motor. • Configura el bloque Digital Output para manejar las señales de dirección (por ejemplo, el pin 12 o 13 del Arduino). 
 
-  4 Simulación del control: • Puedes agregar un bloque de Constant para controlar la velocidad y dirección del motor durante la simulación. • También puedes usar un bloque de Switch para cambiar entre avance y retroceso según la entrada de un sensor. 5Deploy: • Una vez configurado el modelo, conecta el Arduino Mega 2560 a tu computadora mediante un cable USB. • En el menú superior de Simulink, selecciona Deploy to Hardware para cargar el modelo en el Arduino.
+    4 Simulación del control: • Puedes agregar un bloque de Constant para controlar la velocidad y dirección del motor durante la simulación. • También puedes usar un bloque de Switch para cambiar entre avance y retroceso según la entrada de un sensor. 5Deploy: • Una vez configurado el modelo, conecta el Arduino Mega 2560 a tu computadora mediante un cable USB. • En el menú superior de Simulink, selecciona Deploy to Hardware para cargar el modelo en el Arduino.
 
 10 ¿Cómo se implementa el control de trayectorias? 
 
